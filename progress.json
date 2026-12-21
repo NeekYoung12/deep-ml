@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:34:29.848Z",
+  "generated_at": "2026-12-21T05:52:17.530Z",
   "items": {
     "problem:101": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-21T05:34:25.642Z",
       "language": "python",
       "lines": 35
+    },
+    "problem:224": {
+      "kind": "problem",
+      "id": "224",
+      "title": "Group Relative Advantage for GRPO",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/224",
+      "path": "problems/0224-group-relative-advantage-for-grpo",
+      "first_solved_at": "2026-12-21T05:52:16.609Z",
+      "last_pushed_at": "2026-12-21T05:52:16.609Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
