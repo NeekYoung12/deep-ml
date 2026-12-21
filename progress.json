@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-21T05:34:29.848Z",
+  "items": {
+    "problem:101": {
+      "kind": "problem",
+      "id": "101",
+      "title": "Implement the GRPO Objective Function",
+      "difficulty": "hard",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/101",
+      "path": "problems/0101-implement-the-grpo-objective-function",
+      "first_solved_at": "2026-12-21T05:34:25.642Z",
+      "last_pushed_at": "2026-12-21T05:34:25.642Z",
+      "language": "python",
+      "lines": 35
+    }
+  }
+}
